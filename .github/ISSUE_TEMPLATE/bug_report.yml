@@ -1,0 +1,78 @@
+name: "🐞 Bug report / แจ้งปัญหา"
+description: Something doesn't work as it should / มีอะไรทำงานผิดปกติ
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! / ขอบคุณที่แจ้งครับ
+        One problem per issue, please. / 1 ปัญหาต่อ 1 เรื่อง
+  - type: input
+    id: version
+    attributes:
+      label: Version / เวอร์ชัน
+      description: Top of the Launcher, e.g. v1.0.0 / ดูที่มุมบนของ Launcher
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which build / ใช้ตัวไหน
+      options:
+        - Microsoft Store
+        - Portable (.exe test build / ตัวทดสอบ)
+    validations:
+      required: true
+  - type: dropdown
+    id: window
+    attributes:
+      label: Where did it happen / เกิดที่หน้าต่างไหน
+      multiple: true
+      options:
+        - Launcher
+        - Control / ควบคุม
+        - Viewers / ผู้ชม
+        - Interact Live / เวทีเล่น
+        - Tools / เครื่องมือ
+        - Display / แสดงผล
+        - Danmaku / แชทวิ่ง
+        - OBS Browser Source
+        - Not sure / ไม่แน่ใจ
+  - type: dropdown
+    id: source
+    attributes:
+      label: Chat source / แหล่งแชท
+      multiple: true
+      options:
+        - YouTube
+        - Twitch
+        - Kick
+        - TikTok
+        - Social Stream Ninja
+        - Test chat only / แชททดสอบ
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / เกิดอะไรขึ้น
+      description: What you expected and what you saw instead / คาดว่าจะเป็นยังไง แต่ที่เห็นจริงเป็นยังไง
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / ทำยังไงถึงเกิด
+      placeholder: |
+        1. Open Interact Live
+        2. Pick tool T (stickman)
+        3. ...
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot / clip / รูปหรือคลิป
+      description: Drag files here. A short clip helps a lot. / ลากไฟล์มาวางได้เลย
+  - type: input
+    id: os
+    attributes:
+      label: Windows version / เวอร์ชัน Windows
+      placeholder: Windows 11 24H2

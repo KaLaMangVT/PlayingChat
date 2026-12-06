@@ -1,0 +1,71 @@
+PlayingChat — End User License Agreement (EULA)
+
+Copyright (c) 2026 KaLaMangVT. All rights reserved.
+
+PlayingChat (the "Software"), including its program files, designs, sounds,
+graphics and documentation, is owned by KaLaMangVT and is licensed, not sold.
+By installing or using the Software you agree to this Agreement. If you do not
+agree, do not install or use it.
+
+1. LICENSE GRANT
+   a) Store version. If you obtained the Software from the Microsoft Store, you
+      may install and use it on the devices allowed by your Microsoft Store
+      license, under Microsoft's Standard Application License Terms together
+      with this Agreement.
+   b) Test version. If you received a test build (for example a portable .exe
+      from this repository's Releases page or directly from KaLaMangVT), you
+      may use it for evaluation and to give feedback. Test builds may be
+      changed, limited or withdrawn at any time.
+   c) Streaming use. You may use the Software on your live streams and
+      recordings, including monetized ones. The videos and streams you make
+      belong to you.
+
+2. RESTRICTIONS
+   You may not, except where the law expressly allows it despite this limit:
+   a) sell, rent, lend, sublicense, share or redistribute the Software or any
+      part of it, including test builds, without written permission;
+   b) decompile, disassemble, reverse engineer, extract or modify the
+      Software's program files, or create derivative works from them;
+   c) remove or change any copyright notice or this Agreement;
+   d) use the Software's designs, graphics or sounds outside the Software.
+   Custom themes (CSS / HTML / JS) and pictures you create or load yourself
+   through the Software's theme and upload features remain yours.
+
+3. THIRD-PARTY COMPONENTS AND SERVICES
+   The Software includes Electron and Chromium, which are provided under their
+   own licenses (included with the program). The Software connects to
+   third-party chat services (such as YouTube, Twitch, Kick, TikTok and Social
+   Stream Ninja); your use of those services is governed by their own terms.
+
+4. PRIVACY
+   See PRIVACY.md in this repository.
+
+5. UPDATES AND FEEDBACK
+   KaLaMangVT may provide updates but is not required to. If you send
+   suggestions or bug reports, KaLaMangVT may use them freely to improve the
+   Software without any obligation to you.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT, TO THE EXTENT PERMITTED BY LAW.
+
+7. LIMITATION OF LIABILITY
+   TO THE EXTENT PERMITTED BY LAW, KALAMANGVT IS NOT LIABLE FOR ANY INDIRECT,
+   INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR LOSS OF DATA, PROFITS OR
+   REVENUE, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE. TOTAL
+   LIABILITY IS LIMITED TO THE AMOUNT YOU PAID FOR THE SOFTWARE.
+
+8. TERMINATION
+   This license ends automatically if you break this Agreement. You must then
+   stop using the Software and delete all copies.
+
+9. GOVERNING LAW
+   This Agreement is governed by the laws of the Kingdom of Thailand.
+
+10. DOCUMENTATION IN THIS REPOSITORY
+   The manual, text and images in this repository are also
+   Copyright (c) 2026 KaLaMangVT, all rights reserved. You may link to them
+   and quote short parts; do not republish them in full.
+
+Contact: open an issue in this repository.

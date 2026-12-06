@@ -1,0 +1,12 @@
+# system / editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# never commit built programs here — upload them to Releases instead
+*.exe
+*.appx
+*.msix
+*.zip

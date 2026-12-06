@@ -1,0 +1,16 @@
+name: "💡 Idea / เสนอไอเดีย"
+description: A new tool, design or improvement / เครื่องมือ ดีไซน์ หรือสิ่งที่อยากให้ปรับ
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / ไอเดีย
+      description: What should it do, and how would you use it on stream? / อยากให้ทำอะไร และจะใช้ในไลฟ์ยังไง
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Pictures or examples / รูปหรือตัวอย่าง
+      description: Sketches, screenshots or links help. / ภาพร่าง ภาพหน้าจอ หรือลิงก์ตัวอย่าง
