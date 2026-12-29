@@ -2,7 +2,7 @@
 
 โปรแกรมแสดงแชทไลฟ์บนจอสำหรับ VTuber และสตรีมเมอร์บน Windows ข้อความแชทของผู้ชมขึ้นมาเป็นวัตถุจริงบนจอ แล้วคุณเล่นกับมันได้สด ๆ
 
-[English](README.md) · [คู่มือ](docs/manual.th.md) · [แจ้งปัญหา](../../issues/new/choose) · [ประวัติการอัปเดต](CHANGELOG.md)
+[English](README.md) · [วิดีโอวิธีใช้](https://www.youtube.com/playlist?list=PLHYTNVCdIeV4) · [คู่มือ](docs/manual.th.md) · [แจ้งปัญหา](../../issues/new/choose) · [ประวัติการอัปเดต](CHANGELOG.md)
 
 ---
 
@@ -27,6 +27,8 @@ Windows 10/11 (64-bit) · ตัว portable อาจขึ้นหน้า�
 - หน้าจอภาษาไทยและอังกฤษ
 
 ## เริ่มใช้งาน
+
+**วิดีโอวิธีใช้** (Trailer และวิธีใช้ 27 ตอน แยกตามหัวข้อ): [เพลย์ลิสต์ภาษาไทย](https://www.youtube.com/playlist?list=PLHYTNVCdIeV4) · [English playlist](https://www.youtube.com/playlist?list=PLXLFTl14_GzM)
 
 1. เปิดโปรแกรม จะเจอหน้า **Launcher** เลือกภาษา
 2. เปิดหน้าต่าง **ควบคุม (Control)** แล้วตั้งแหล่งแชท (ลิงก์ช่องหรือชื่อช่อง)

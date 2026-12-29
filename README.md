@@ -3,7 +3,7 @@
 **Live chat you can play with — grab it, throw it, punch it, shoot it, burn it, freeze it, shred it.**
 A chat overlay for VTubers and streamers on Windows. Your viewers' messages show up on stream as real objects, and you play with them live.
 
-[ภาษาไทย](README.th.md) · [Manual (Thai)](docs/manual.th.md) · [Report a bug](../../issues/new/choose) · [Changelog](CHANGELOG.md)
+[ภาษาไทย](README.th.md) · [How-to videos](https://www.youtube.com/playlist?list=PLXLFTl14_GzM) · [Manual (Thai)](docs/manual.th.md) · [Report a bug](../../issues/new/choose) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -33,6 +33,8 @@ Windows 10/11 (64-bit). The portable build may show a SmartScreen warning: click
 2. Open **Control** → set your chat source (channel link or name).
 3. Add it to OBS: **Window Capture** the *Interact Live* or *Display* window, or add a **Browser Source** with the link shown in the Launcher (1920×1080).
 4. Open **Tools**, pick a tool, and play in the *Interact Live* window.
+
+**How-to videos** (a trailer and 27 short parts, one per feature): [English playlist](https://www.youtube.com/playlist?list=PLXLFTl14_GzM) · [Thai playlist](https://www.youtube.com/playlist?list=PLHYTNVCdIeV4)
 
 Full manual (Thai): [docs/manual.th.md](docs/manual.th.md)
 
