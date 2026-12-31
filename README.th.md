@@ -11,9 +11,9 @@
 | | |
 |---|---|
 | **Microsoft Store** (แนะนำ อัปเดตอัตโนมัติ) | <https://apps.microsoft.com/detail/9NHQ0WJBN5BX> |
-| **ตัวทดสอบ** (portable `.exe` ไม่ต้องติดตั้ง) | [Releases](../../releases) — สำหรับลองใช้และส่งความเห็น |
+| **Steam** (เร็ว ๆ นี้ — กด wishlist ไว้ได้) | <https://store.steampowered.com/app/5837460> |
 
-Windows 10/11 (64-bit) · ตัว portable อาจขึ้นหน้าจอ SmartScreen ให้กด **More info → Run anyway**
+Windows 10/11 (64-bit)
 
 ## ทำอะไรได้บ้าง
 
@@ -39,7 +39,7 @@ Windows 10/11 (64-bit) · ตัว portable อาจขึ้นหน้า�
 
 ## แจ้งปัญหา / เสนอไอเดีย
 
-ใช้หน้า [Issues](../../issues/new/choose) บอกเวอร์ชัน (มุมบนของ Launcher) ว่าใช้ตัว Store หรือ portable และขั้นตอนที่ทำให้เกิดปัญหา ถ้ามีภาพหน้าจอหรือคลิปสั้น ๆ จะช่วยได้มาก
+ใช้หน้า [Issues](../../issues/new/choose) บอกเวอร์ชัน (มุมบนของ Launcher) ว่าใช้ตัวไหน (Microsoft Store, Steam หรือ Standalone ดูได้ข้างเลขเวอร์ชัน) และขั้นตอนที่ทำให้เกิดปัญหา ถ้ามีภาพหน้าจอหรือคลิปสั้น ๆ จะช่วยได้มาก
 
 ## ความเป็นส่วนตัว
 

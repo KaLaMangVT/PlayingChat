@@ -12,9 +12,9 @@ A chat overlay for VTubers and streamers on Windows. Your viewers' messages show
 | | |
 |---|---|
 | **Microsoft Store** (recommended, updates itself) | <https://apps.microsoft.com/detail/9NHQ0WJBN5BX> |
-| **Test build** (portable `.exe`, no install) | [Releases](../../releases) — for trying it out and sending feedback |
+| **Steam** (coming soon — add it to your wishlist) | <https://store.steampowered.com/app/5837460> |
 
-Windows 10/11 (64-bit). The portable build may show a SmartScreen warning: click **More info → Run anyway**.
+Windows 10/11 (64-bit).
 
 ## What it does
 
@@ -40,7 +40,7 @@ Full manual (Thai): [docs/manual.th.md](docs/manual.th.md)
 
 ## Bugs and ideas
 
-Please use [Issues](../../issues/new/choose). Include your version (top of the Launcher), Store or portable, and steps to reproduce. Screenshots or a short clip help a lot.
+Please use [Issues](../../issues/new/choose). Include your version (top of the Launcher), which build (Microsoft Store, Steam or Standalone — shown next to the version), and steps to reproduce. Screenshots or a short clip help a lot.
 
 ## Privacy
 
